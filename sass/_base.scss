@@ -88,7 +88,6 @@ ul {
   width: 95%;
   height: 95%;
 }
-
 .boxModel img {
   border: 2px solid $color-img-border;
   padding: 20px;
@@ -105,23 +104,19 @@ ul {
   color: $color-bi;
   margin: 25px;
 }
-
 .servicios {
   @include flex-column-start;
   padding: 20px;
   @include typography($font-abel, bold, large);
 }
-
 .paquetes {
   @extend %flex-col-sans-serif;
 }
-
 .contacto {
   @include flex-column-start;
   padding: 30px;
   @include typography($font-abel, normal, 25px);
 }
-
 .mapa {
   display: flex;
   justify-content: center;
