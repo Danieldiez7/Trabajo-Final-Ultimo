@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Abel&family=Cinzel:wght@400..900&display=swap");
+p, .paquetes {
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: large; }
+
+.cinzel, .Titulo2, .titulo2 {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-size: 50px;
+  text-align: center; }
+
+.p-card {
+  font-family: "Abel", sans-serif;
+  font-size: 25px;
+  font-weight: bold; }
+
+@use "./variables" as *;
+@use "./base" as *;
+body {
+  width: 100%;
+  max-width: 414px;
+  margin: 3px;
+  padding: 0px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f6c6c6; }
+  @media (min-width: 415px) and (max-width: 1024px) {
+    body {
+      max-width: 1024px;
+      background-color: #dae7aa; } }
+  @media (min-width: 1025px) {
+    body {
+      max-width: 1920px;
+      background-color: #eb9191; } }
+
+.navbar-brand {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  font-size: 25px;
+  font-weight: bold; }
+
+.nav-item a {
+  font-weight: bold;
+  font-size: 20px; }
+
+.logoPeru {
+  width: 70px;
+  height: 70px;
+  margin-left: auto; }
+
+h2 {
+  color: #c41111;
+  font-size: 25px; }
+
+h3 {
+  color: #130e0e;
+  font-size: 15px;
+  text-align: left; }
+
+ul {
+  list-style: none; }
+
+.pie {
+  display: flex;
+  gap: 15px; }
+
+.abel {
+  font-family: "Abel", sans-serif;
+  font-weight: 400;
+  font-size: 40px;
+  text-align: center; }
+
+.p-card {
+  padding: 20px; }
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center; }
+
+.box {
+  border: 5px solid black;
+  padding: 0px;
+  width: 95%;
+  height: 95%; }
+
+.boxModel img {
+  border: 2px solid #e9e3e3;
+  padding: 20px;
+  margin: 50px; }
+
+.Titulo2, .titulo2 {
+  padding: 50px; }
+
+.bi {
+  font-size: 30px;
+  color: #1d1b1b;
+  margin: 25px; }
+
+.servicios {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  font-family: "Abel", sans-serif;
+  font-weight: bold;
+  font-size: large; }
+
+.contacto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+  font-family: "Abel", sans-serif;
+  font-weight: normal;
+  font-size: 25px; }
+
+.mapa {
+  display: flex;
+  justify-content: center;
+  width: 40%;
+  margin: auto; }
+
+/*# sourceMappingURL=estilos.css.map */

@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Cinzel:wght@400..900&display=swap');
+
+@use "./variables" as *;
+@use "./base" as *;
+body {
+  width: 100%;
+  max-width: 414px;
+  margin: 3px;
+  padding: 0px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: $bg-body-mobile;
+
+  @media (min-width: 415px) and (max-width: 1024px) {
+    max-width: 1024px;
+    background-color: $bg-body-tablet;
+  }
+
+  @media (min-width: 1025px) {
+    max-width: 1920px;
+    background-color: $bg-body-desktop;
+  }
+}
+
+.navbar-brand {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.nav-item a {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logoPeru {
+  width: 70px;
+  height: 70px;
+  margin-left: auto;
+}
+
+h2 {
+  color: $color-h2;
+  font-size: 25px;
+}
+
+h3 {
+  color: $color-h3;
+  font-size: 15px;
+  text-align: left;
+}
+
+p {
+  @extend %flex-col-sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+
+.pie {
+  display: flex;
+  gap: 15px;
+}
+
+.cinzel {
+  @extend %typo-cinzel-center;
+}
+
+.abel {
+  @include typography($font-abel, 400, 40px, center);
+}
+
+.p-card {
+  @extend %typo-abel-large;
+  padding: 20px;
+}
+
+.container {
+  @include flex-center;
+}
+
+.box {
+  border: 5px solid $color-box-border;
+  padding: 0px;
+  width: 95%;
+  height: 95%;
+}
+
+.boxModel img {
+  border: 2px solid $color-img-border;
+  padding: 20px;
+  margin: 50px;
+}
+
+.Titulo2, .titulo2 {
+  @extend %typo-cinzel-center;
+  padding: 50px;
+}
+
+.bi {
+  font-size: 30px;
+  color: $color-bi;
+  margin: 25px;
+}
+
+.servicios {
+  @include flex-column-start;
+  padding: 20px;
+  @include typography($font-abel, bold, large);
+}
+
+.paquetes {
+  @extend %flex-col-sans-serif;
+}
+
+.contacto {
+  @include flex-column-start;
+  padding: 30px;
+  @include typography($font-abel, normal, 25px);
+}
+
+.mapa {
+  display: flex;
+  justify-content: center;
+  width: 40%;
+  margin: auto;
+}
